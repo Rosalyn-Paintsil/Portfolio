@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenLeaf E-Commerce Analytics - Rosalyn Paintsil</title>
+    
+    <script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script src="/_vercel/insights/script.js"></script>
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="breakpoint.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">Port<span>folio.</span></a>
+        <i class="bx bx-menu" id="menu-icon"></i>
+        <nav class="navbar">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#portfolio">Portfolio</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="project-details">
+        
+        <a href="index.html#portfolio" class="back-btn">
+            <i class='bx bx-left-arrow-alt'></i> Back to Projects
+        </a>
+
+        <div class="project-header">
+            <h1 class="heading" style="text-align: left;">GreenLeaf Stores: Driving Growth with Eco-Data</h1>
+            <div class="project-meta">
+                <span>Power BI</span>
+                <span>Excel</span>
+                <span>Star Schema</span>
+                <span>Supply Chain Analytics</span>
+                <span>Startup Strategy</span>
+            </div>
+        </div>
+
+         <div class="video-wrapper">
+            <img src="img/Green1.png" alt="GreenLeaf Stores Sales & Shipping Dashboard" style="width:100%; border-radius: 10px;">
+        </div>
+
+        <div class="project-content">
+            
+            <h2>Overview</h2>
+            <p>
+                <strong>GreenLeaf Stores</strong> is a U.S.-based e-commerce startup specializing in eco-friendly home products. After a year of rapid growth, the company faced "scaling pains"—fragmented data and a lack of clear KPIs made it difficult to track if the business was truly profitable.
+            </p>
+            <p>
+                As a <strong>Data Scientist / Business Analyst</strong>, I led the transition from ad-hoc spreadsheets to a structured Power BI environment. I standardized the dataset, modeled a Star Schema, and delivered interactive dashboards that provided a "Single Source of Truth" for sales, shipping, and customer retention.
+            </p>
+            
+            <h2>Project Objectives</h2>
+            <ul class="feature-list">
+                <li><i class='bx bx-check-circle'></i> <strong>Data Standardization:</strong> Clean and consolidate a year's worth of inconsistent sales records.</li>
+                <li><i class='bx bx-check-circle'></i> <strong>Supply Chain Visibility:</strong> Track the "Pending → Shipped → Delivered" lifecycle to identify fulfillment bottlenecks.</li>
+                <li><i class='bx bx-check-circle'></i> <strong>Profitability Analysis:</strong> Define and calculate Total Sales, Profit, and Profit Margins across product categories.</li>
+                <li><i class='bx bx-check-circle'></i> <strong>Customer Retention:</strong> Identify repeat purchase patterns and segment customers by churn risk.</li>
+            </ul>
+
+            <div class="portfolio-links" style="margin: 3rem 0;">
+                <a href="#" target="_blank" class="btn-demo">
+                    <i class='bx bx-desktop'></i> View Interactive Dashboard
+                </a>
+                <a href="#" target="_blank" class="btn-code">
+                    <i class='bx bxl-github'></i> View Data Model
+                </a>
+            </div>
+
+            <div class="report-section">
+                <h2 class="report-title">Project Report: E-Commerce Operational Excellence</h2>
+                <div class="report-meta">
+                    Author: Rosalyn Paintsil | Data Scientist & Business Analyst
+                </div>
+
+                <h3 class="report-subtitle">1. Foundational KPIs</h3>
+                <div class="kpi-grid">
+                    <div class="kpi-card">
+                        <h4>Total Records</h4>
+                        <span style="color: #00fbff;">1,000+</span>
+                    </div>
+                    <div class="kpi-card">
+                        <h4>Profit Margin</h4>
+                        <span>Target: 25%</span>
+                    </div>
+                    <div class="kpi-card">
+                        <h4>Return Rate</h4>
+                        <span style="color: #ff4d4d;">Audit Complete</span>
+                    </div>
+                    <div class="kpi-card">
+                        <h4>Shipping Cycle</h4>
+                        <span>Efficiency Identified</span>
+                    </div>
+                </div>
+
+                <h3 class="report-subtitle">2. The Challenge: "Flying Blind"</h3>
+                <p>
+                    As an early-stage startup, GreenLeaf Stores was operating on "gut instinct." Missing unit prices, inconsistent naming conventions, and a lack of defined KPIs meant leadership couldn't confidently identify their most profitable products or why certain shipping routes were underperforming.
+                </p>
+
+                <h3 class="report-subtitle">3. Methodology & Star Schema Design</h3>
+                <p>I structured the project to ensure scalability as the store grows.</p>
+                
+                <ul class="feature-list">
+                    <li><strong>Data Cleansing:</strong> Standardized mixed-casing in names and imputed missing Unit Price values using category averages.</li>
+                    <li><strong>Modeling:</strong> Built a Star Schema in Power BI, connecting a central <strong>Orders Fact Table</strong> to specific dimension tables for Geography and Products.</li>
+                    <li><strong>Visualizations:</strong> Created a 3-tab dashboard: <em>Sales Trends</em>, <em>Customer Insights</em>, and <em>Shipping & Returns</em>.</li>
+                </ul>
+
+                <h3 class="report-subtitle">4. Critical Data Insights</h3>
+                <p><strong>A. Return Patterns:</strong> Identified a correlation between fragile product categories and high return rates in specific states, suggesting a need for enhanced packaging for those routes.</p>
+                <p><strong>B. Shipping Latency:</strong> Mapped the order lifecycle to reveal that the "Pending to Shipped" stage was the primary bottleneck, causing 60% of delivery delays.</p>
+                <p><strong>C. Customer Value:</strong> Discovered that 20% of repeat customers in top states were responsible for 45% of total annual profit, highlighting a high-value segment for loyalty rewards.</p>
+
+                <h3 class="report-subtitle">5. Strategic Recommendations</h3>
+                
+                <div class="recommendation-box">
+                    <h4>Operational Efficiency</h4>
+                    <p><strong>Action:</strong> Implement a pre-shipment quality check and a defect-tagging system for categories with high return rates.</p>
+                </div>
+
+                <div class="recommendation-box">
+                    <h4>Fulfillment Strategy</h4>
+                    <p><strong>Action:</strong> Monitor shipping dashboards weekly to flag delays immediately and incentivize delivery partners based on on-time performance.</p>
+                </div>
+
+                <div class="recommendation-box" style="border-left-color: #00fbff;">
+                    <h4>Marketing & Retention</h4>
+                    <p><strong>Action:</strong> Launch targeted loyalty rewards for repeat customers and offer proactive support for those experiencing shipping delays to mitigate churn.</p>
+                </div>
+
+                <h3 class="report-subtitle">6. Conclusion</h3>
+                <p>
+                    By moving GreenLeaf Stores from fragmented spreadsheets to a structured **Power BI** environment, I provided the analytical foundation necessary for scaling. Leadership now makes decisions based on real-time trends rather than ad-hoc reports, ensuring sustainable growth for the brand.
+                </p>
+
+            </div>
+            </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>© 2025 Rosalyn Paintsil. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

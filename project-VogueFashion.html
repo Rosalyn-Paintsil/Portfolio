@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vogue Ladies Analytics - Rosalyn Paintsil</title>
+    
+    <script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script src="/_vercel/insights/script.js"></script>
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="breakpoint.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">Port<span>folio.</span></a>
+        <i class="bx bx-menu" id="menu-icon"></i>
+        <nav class="navbar">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#portfolio">Portfolio</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="project-details">
+        
+        <a href="index.html#portfolio" class="back-btn">
+            <i class='bx bx-left-arrow-alt'></i> Back to Projects
+        </a>
+
+        <div class="project-header">
+            <h1 class="heading" style="text-align: left;">Vogue Ladies: Fashion Meets Data</h1>
+            <div class="project-meta">
+                <span>Power BI</span>
+                <span>Excel</span>
+                <span>Data Modeling</span>
+                <span>DAX</span>
+                <span>Retail Analytics</span>
+                <span>KPIs</span>
+            </div>
+        </div>
+
+         <div class="video-wrapper">
+            <video controls poster="img/Vogue1.png">
+                <source src="videos/VogueFashion.mp4" type="video/mp4"> 
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <div class="project-content">
+            
+            <h2>Overview</h2>
+            <p>
+                <strong>Vogue Ladies Analytics</strong> is a comprehensive retail intelligence project designed for a fictional Nigerian fashion retailer. By analyzing sales and customer data across hybrid channels (Pop-up, Web, and App), this project transforms raw data into a strategic roadmap for growth.
+            </p>
+            <p>
+                Using <strong>Power BI</strong> and <strong>Excel</strong>, I standardized data from over 200+ customers to eliminate blind spots in regional performance and customer loyalty, aligning retail strategy with real-time performance metrics.
+            </p>
+            
+            <h2>Project Objectives</h2>
+            <ul class="feature-list">
+                <li><i class='bx bx-check-circle'></i> <strong>Regional Insights:</strong> Identify which Nigerian states drive the highest revenue and growth potential.</li>
+                <li><i class='bx bx-check-circle'></i> <strong>Customer Segmentation:</strong> Evaluate if VIP customers justify their acquisition costs compared to regular buyers.</li>
+                <li><i class='bx bx-check-circle'></i> <strong>Channel Analysis:</strong> Compare performance across the mobile app, e-commerce website, and in-store purchases.</li>
+                <li><i class='bx bx-check-circle'></i> <strong>Data Centralization:</strong> Create a clean Star Schema to replace fragmented, reactive decision-making.</li>
+            </ul>
+
+            <div class="portfolio-links" style="margin: 3rem 0;">
+                <a href="#" target="_blank" class="btn-code">
+                    <i class='bx bxl-github'></i> View Source Code
+                </a>
+                <a href="#" target="_blank" class="btn-demo">
+                    <i class='bx bx-laptop'></i> View Interactive Dashboard
+                </a>
+            </div>
+
+            <div class="report-section">
+                <h2 class="report-title">Project Report: Vogue Ladies Retail Analysis</h2>
+                <div class="report-meta">
+                    Author: Rosalyn Paintsil | Data Scientist & Business Analyst
+                </div>
+
+                <h3 class="report-subtitle">1. Problem Statement: The Visibility Gap</h3>
+                <p>
+                    Launched in 2023, Vogue Ladies grew rapidly but lacked a data-driven foundation. Leadership couldn't determine which sales channels were most effective or if their "VIP" strategy was actually profitable. Without reliable insights, marketing and expansion efforts were fragmented.
+                </p>
+
+                <h3 class="report-subtitle">2. Solution Architecture & Tools</h3>
+                <p>I implemented a robust data pipeline to ensure accuracy and "single source of truth" reporting.</p>
+                <ul class="feature-list">
+                    <li><strong>Data Preparation:</strong> Excel used for cleaning 200+ customer records and standardizing inconsistent regional values.</li>
+                    <li><strong>Data Modeling:</strong> Built a Star Schema in Power BI with a central <em>SalesFact</em> table connected to Product, Store, Channel, and Customer dimensions.</li>
+                    <li><strong>Advanced Analytics:</strong> Developed custom DAX measures for Sales Growth %, VIP Contribution, and Average Revenue per Customer (ARPC).</li>
+                    <li><strong>Visualization:</strong> Designed a 3-page interactive dashboard (Executive, Customer/Product, and Regional).</li>
+                </ul>
+                
+                <div class="recommendation-box" style="border-left-color: #ff4d4d;">
+                    <h4>Technical Highlight: The Star Schema</h4>
+                    <p>By establishing a proper <strong>Date Dimension</strong> and clean relationships, the model supports seamless "Time Intelligence" analysis, allowing the business to compare Month-over-Month growth instantly.</p>
+                </div>
+
+                <h3 class="report-subtitle">3. Key Business Insights</h3>
+                <p><strong>A. VIP Loyalty:</strong> Identified that while VIPs represent a smaller segment, their contribution to total revenue is significant, justifying the introduction of a structured "Regular to VIP" upgrade path.</p>
+                <p><strong>B. Channel Mix:</strong> The mobile-first shopping app shows higher engagement, suggesting that gamification and exclusive "App-only" drops would further boost retention.</p>
+                <p><strong>C. Regional Expansion:</strong> State-level sales mapping revealed specific high-performing clusters in Nigeria where future physical pop-up stores should be prioritized.</p>
+
+                <h3 class="report-subtitle">4. Key Deliverables</h3>
+                <ul class="feature-list">
+                    <li><i class='bx bx-pie-chart-alt'></i> <strong>Executive Overview:</strong> High-level KPIs including Monthly Sales Trends and Channel Mix.</li>
+                    <li><i class='bx bx-user-voice'></i> <strong>Customer & Product Insights:</strong> Segment analysis to identify top-performing SKUs and the impact of discounts.</li>
+                    <li><i class='bx bx-map-alt'></i> <strong>Regional Performance:</strong> Heatmaps for state-level sales and regional comparisons.</li>
+                </ul>
+
+                <h3 class="report-subtitle">5. Strategic Recommendations</h3>
+                
+                <div class="recommendation-box">
+                    <h4>Customer Growth</h4>
+                    <p><strong>Action:</strong> Launch a VIP referral program and re-engagement campaigns for high-volume buyers to create a "Pro Buyer" tier.</p>
+                </div>
+
+                <div class="recommendation-box">
+                    <h4>Pricing & Sales</h4>
+                    <p><strong>Action:</strong> Pilot "Buy Now, Pay Later" (BNPL) options to drive high-value luxury purchases without diluting brand prestige with heavy discounts.</p>
+                </div>
+
+                <div class="recommendation-box">
+                    <h4>Operational Scaling</h4>
+                    <p><strong>Action:</strong> Use the "Best of Q2" SKU data to optimize inventory and collaborate with local influencers in top-performing states identified on the map.</p>
+                </div>
+
+                <h3 class="report-subtitle">6. Conclusion</h3>
+                <p>
+                    This project demonstrates how <strong>Rosalyn Paintsil</strong> leverages Power BI to transform raw retail data into a competitive advantage. By focusing on data quality and intentional storytelling, Vogue Ladies now has the visibility needed to scale from a startup to a market leader.
+                </p>
+
+            </div>
+            </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>© 2025 Rosalyn Paintsil. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

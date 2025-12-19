@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaMart Analytics - Rosalyn Paintsil</title>
+    
+    <script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script src="/_vercel/insights/script.js"></script>
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="breakpoint.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">Port<span>folio.</span></a>
+        <i class="bx bx-menu" id="menu-icon"></i>
+        <nav class="navbar">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#portfolio">Portfolio</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="project-details">
+        
+        <a href="index.html#portfolio" class="back-btn">
+            <i class='bx bx-left-arrow-alt'></i> Back to Projects
+        </a>
+
+        <div class="project-header">
+            <h1 class="heading" style="text-align: left;">NovaMart: Subscription Intelligence</h1>
+            <div class="project-meta">
+                <span>PostgreSQL</span>
+                <span>SQL Queries</span>
+                <span>Power BI</span>
+                <span>DAX</span>
+                <span>Customer Segmentation</span>
+                <span>KPIs</span>
+            </div>
+        </div>
+
+         <div class="video-wrapper">
+            <video controls poster="img/Nova1.png">
+                <source src="videos/NovaMart_Demo.mp4" type="video/mp4"> 
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <div class="project-content">
+            
+            <h2>Overview</h2>
+            <p>
+                <strong>NovaMart</strong> is a digital-first Nigerian subscription service providing curated lifestyle bundles (wellness, tech, and home essentials). Despite rapid growth, the company struggled to translate transaction and feedback data into a clear strategy for retention and profitability.
+            </p>
+            <p>
+                As the <strong>Data Scientist / Business Analyst</strong>, I built an end-to-end analytical framework. By restoring the database in <strong>PostgreSQL</strong> for deep exploration and visualizing the results in <strong>Power BI</strong>, I identified critical revenue leakages and optimized bundle performance.
+            </p>
+            
+            <h2>Project Objectives</h2>
+            <ul class="feature-list">
+                <li><i class='bx bx-check-circle'></i> <strong>Profitability Analysis:</strong> Determine which lifestyle bundles drive the highest margins.</li>
+                <li><i class='bx bx-check-circle'></i> <strong>Leakage Identification:</strong> Analyze the impact of failed payments (700+ transactions) on total revenue.</li>
+                <li><i class='bx bx-check-circle'></i> <strong>Customer Retention:</strong> Segment customers by age and behavior to reduce churn in price-sensitive groups.</li>
+                <li><i class='bx bx-check-circle'></i> <strong>Feedback Loop:</strong> Correlate support ticket ratings with operational failures (delivery/payments).</li>
+            </ul>
+
+            <div class="portfolio-links" style="margin: 3rem 0;">
+                <a href="#" target="_blank" class="btn-code">
+                    <i class='bx bxl-postgresql'></i> View SQL Queries
+                </a>
+                <a href="#" target="_blank" class="btn-demo">
+                    <i class='bx bx-bar-chart-square'></i> Live Dashboard
+                </a>
+            </div>
+
+            <div class="report-section">
+                <h2 class="report-title">Project Report: Turning Lifestyle Bundles into Data Insights</h2>
+                <div class="report-meta">
+                    Author: Rosalyn Paintsil | Data Scientist & Business Analyst
+                </div>
+
+                <h3 class="report-subtitle">1. Impact & Key Metrics</h3>
+                <div class="kpi-grid">
+                    <div class="kpi-card">
+                        <h4>Wellness Share</h4>
+                        <span style="color: #00fbff;">43.8%</span>
+                    </div>
+                    <div class="kpi-card">
+                        <h4>Avg Discount</h4>
+                        <span>12.5%</span>
+                    </div>
+                    <div class="kpi-card">
+                        <h4>Failed Payments</h4>
+                        <span style="color: #ff4d4d;">728</span>
+                    </div>
+                    <div class="kpi-card">
+                        <h4>Unresolved Tickets</h4>
+                        <span>20%</span>
+                    </div>
+                </div>
+
+                <h3 class="report-subtitle">2. The Business Problem: Operational Blind Spots</h3>
+                <p>
+                    NovaMart faced a "data silos" problem: mixed subscription types (recurring vs. one-time) made revenue forecasting impossible, and failed payments were skewing financial reports. Furthermore, low ticket ratings were a mystery due to unorganized customer feedback.
+                </p>
+
+                <h3 class="report-subtitle">3. Methodology & Workflow</h3>
+                <p>I utilized a hybrid SQL-BI approach to ensure data integrity before visualization.</p>
+                <ul class="feature-list">
+                    <li><strong>SQL Exploration:</strong> Restored the database in PostgreSQL to query top bundles, discount effects, and payment outcomes.</li>
+                    <li><strong>Data Modeling:</strong> Established Star Schema relationships in Power BI between Customers, Orders, Payments, and Bundles.</li>
+                    <li><strong>DAX Implementation:</strong> Created measures for Average Order Value (AOV), Profit Margins, and Churn Risk.</li>
+                    <li><strong>Visualization:</strong> Built a multi-page dashboard featuring Sales by Region heatmaps and Bundle Profitability matrices.</li>
+                </ul>
+
+                
+
+                <h3 class="report-subtitle">4. Critical Data Insights</h3>
+                <p><strong>A. Revenue Concentration:</strong> The top 10 customers drive over 30% of revenue, indicating a high dependency on a small VIP group.</p>
+                <p><strong>B. Discount Paradox:</strong> High discounts (12.5% avg) helped tech bundles move but severely eroded the margins of high-performing Wellness kits.</p>
+                <p><strong>C. The Leakage:</strong> 728 failed transactions were identified as the primary driver for low customer satisfaction ratings.</p>
+
+                <h3 class="report-subtitle">5. Recommendations & Next Steps</h3>
+                
+                <div class="recommendation-box">
+                    <h4>Bundle & Discount Strategy</h4>
+                    <p><strong>Action:</strong> Review Tech bundle ROI and reduce aggressive discounting on Wellness bundles to preserve healthy margins.</p>
+                </div>
+
+                <div class="recommendation-box">
+                    <h4>Customer Loyalty</h4>
+                    <p><strong>Action:</strong> Introduce a 3-tier loyalty program (Silver, Gold, Platinum) to target high-AOV adult segments and retain price-sensitive youth.</p>
+                </div>
+
+                <div class="recommendation-box" style="border-left-color: #ff4d4d;">
+                    <h4>Technical Fixes</h4>
+                    <p><strong>Action:</strong> Improve payment gateway reliability to recapture the revenue lost to the 728 failed payments identified in the SQL audit.</p>
+                </div>
+
+                <h3 class="report-subtitle">6. Conclusion</h3>
+                <p>
+                    By moving from raw subscription logs to a structured <strong>Power BI</strong> dashboard, NovaMart now has a roadmap for sustainable scaling. The project highlights the power of <strong>SQL</strong> for data auditing and <strong>BI</strong> for executive storytelling.
+                </p>
+
+            </div>
+            </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>© 2025 Rosalyn Paintsil. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
